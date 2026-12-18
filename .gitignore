@@ -4,3 +4,5 @@ __pycache__/
 .venv/
 venv/
 .env
+employee_management/backend/employees.sqlite3
+employee_management/backend/employees.sqlite3-*

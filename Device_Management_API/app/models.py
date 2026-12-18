@@ -63,24 +63,3 @@ class AlertCreate(BaseModel):
         if not message:
             raise ValueError("Alert message cannot be blank")
         return message
-
-
-class OrderCreate(OrderBase):
-    pass
-
-
-class Order(OrderBase):
-    order_id: int
-    created_at: datetime
-
-    class Config:
-        from_attributes = True
-
-
-class OrderResponse(BaseModel):
-    order_id: int
-    item_id: int
-    quantity: int
-    total: float
-    created_at: datetime
->>>>>>> origin/main
